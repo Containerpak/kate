@@ -4,7 +4,7 @@
   "name": "Kate",
   "description": "A full-featured text editor with projects, sessions and an integrated terminal.",
   "version": "26.08.1",
-  "image": "ghcr.io/containerpak/kate@sha256:d695363e595823d80ff6ca49981553373671e96df88ba19167ef9bcc20dd4b6e",
+  "image": "ghcr.io/containerpak/kate@sha256:3f48f623968708a92b10ac13a136c9d8df5499094666a6f48ad1b0c747f1af6d",
   "binaries": [
     "/usr/bin/kate"
   ],
